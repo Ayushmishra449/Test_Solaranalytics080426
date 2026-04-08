@@ -1,0 +1,31 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pycache
+
+# Environment
+.env
+*.env
+
+# Databases & dumps
+*.db
+*.sql
+
+# Logs & runtime output
+logs/
+backend/logs/
+*.log
+output*.txt
+server_log.txt
+uvicorn_log.txt
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
